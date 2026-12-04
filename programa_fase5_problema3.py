@@ -1,5 +1,5 @@
 # Nombre del estudiante: Liyen Nicole Melo Alpala
-#  Documento de identidad:1097394074
+# Documento de identidad:1097394074
 # Grupo:  213022_294
 # Programa: Ingeniería en inteligencia artificial y ciencia de datos
 # Código fuente: autoría propia
